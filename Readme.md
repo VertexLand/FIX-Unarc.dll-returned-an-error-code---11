@@ -12,7 +12,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Build](https://img.shields.io/badge/build-single--file-orange.svg)](#-building)
 
-[**⬇ Download**](#-building) · [**📸 Screenshot**](#-screenshot) · [**🎯 What it fixes**](#-what-it-fixes) · [**☕ Donate**](https://buymeacoffee.com/flamingovi)
+**[Download](https://github.com/VertexLand/FIX-Unarc.dll-returned-an-error-code---11/releases/tag/v1.0.0)** · [**📸 Screenshot**](#-screenshot) · [**🎯 What it fixes**](#-what-it-fixes) · [**☕ Donate**](https://buymeacoffee.com/flamingovi)
 
 Made by **[VertexLand](https://github.com/VertexLand)** · Powered by **[FlamingoLauncher](https://github.com/VertexLand/FlamingoLauncher/)**
 
@@ -119,12 +119,4 @@ Watch the log. Green `OK` lines are good, yellow `WARN` lines need a look, red `
 - Click **▶ Launch Installer** to run `setup.exe` **as Administrator**
 
 ---
-
-## 🔧 Building
-
-### Requirements
-
-- **MSVC 2019/2022** (x64) **or** **MinGW-w64**
-- Windows 10 SDK (for MSVC)
-
 
