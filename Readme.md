@@ -106,7 +106,7 @@ Right-click `unarc11.exe` → **Run as administrator**.
 |---|---|---|
 | **Install Path** | `D:\Games\MyGame` | Where the installer should extract |
 | **Installer Path** | `D:\Downloads\setup.exe` | The failing installer |
-| **Required Free GB** | `60` | Use ~**1.5×** the unpacked size |
+| **Required Free GB** | `500` | Use ~**1.5×** the unpacked size |
 | **Expected SHA-256** | *(paste from source)* | Optional but recommended |
 
 ### 4. Click **▶ Run All Safe Checks**
